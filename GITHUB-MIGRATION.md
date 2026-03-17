@@ -5,7 +5,7 @@
 ### 1. Define Scope & Objectives
 - Identify why you’re migrating  
 - Decide which repos are in-scope  
-- Determine deadlines and constraints  
+- deadlines and constraints ?
 - Establish success criteria  
 
 ---
@@ -15,8 +15,8 @@
 - Repo size and LFS usage  
 - GitHub Actions pipelines  
 - Issues, PRs, labels, milestones  
-- Webhooks, integrations, apps  
-- Permissions & teams  
+- Webhooks ? -- maybe not
+- Permissions & teams
 
 ---
 
@@ -41,7 +41,7 @@
 - Only code & commit history  
 - Manual rebuild of issues & CI
 
-#### C. Hybrid (Most Common)
+#### C. Hybrid (Most Common - Most likely to go with?)
 - Import repos & issues  
 - Rebuild CI/CD manually
 
