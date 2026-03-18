@@ -3,20 +3,20 @@
 ## Initial Steps
 
 ### 1. Define Scope & Objectives
-- Identify why you’re migrating  
+- Identify why you’re migrating
 - Decide which repos are in-scope  
-- deadlines and constraints ?
-- Establish success criteria  
+- deadlines and constraints
+- Establish success criteria   
 
 ---
 
 ### 2. Inventory Your GitHub Environment
 - Active vs archived repositories  
-- Repo size and LFS usage  
-- GitHub Actions pipelines  
-- Issues, PRs, labels, milestones  
-- Webhooks ? -- maybe not
-- Permissions & teams
+- Repo size (Optional - Large File Storage Usage git-lfs?)
+- GitHub Actions pipelines
+- PRs, labels (Optional - milestones, issues - not used in the current GitLab setup)
+- Webhooks (currently not used)
+- Permissions & teams - agrees on what is the best set up
 
 ---
 
