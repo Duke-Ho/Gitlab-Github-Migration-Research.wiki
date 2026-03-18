@@ -39,11 +39,11 @@
 
 #### B. Git-only Migration
 - Only code & commit history  
-- Manual rebuild of issues & CI
+- rebuild of issues & CI
 
 #### C. Hybrid (Most Common - Most likely to go with?)
-- Import repos & issues  
-- Rebuild CI/CD manually
+- Import repos & issues (With GitHub Enterprise Importer Gitlab Group)
+- Rebuild CI/CD manually (Manual mapping of users/secrets)
 
 ---
 
